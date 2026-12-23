@@ -27,6 +27,10 @@ statically linked with the mingw-w64 runtime (Copyright (c) 2009, 2010 by the mi
 2.1 and public domain parts, https://www.mingw-w64.org) and with LLVM libc++, libunwind and compiler-rt (Apache License
 2.0 with LLVM Exceptions, https://llvm.org/LICENSE.txt).
 
+## Archivo (SIL Open Font License 1.1)
+Typeface of the FabStream logo and website (`server/public/fonts/archivo-var.woff2`, subset). Copyright The Archivo Project Authors
+(https://github.com/Omnibus-Type/Archivo). License: https://openfontlicense.org
+
 ## H.264 / AAC patent notice
 H.264 encoding may be subject to patent licenses (e.g. Via LA) in some countries.
 Hardware encoders (NVENC/QSV/AMF) use the GPU vendor's driver-provided licenses.
